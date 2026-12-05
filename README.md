@@ -35,7 +35,7 @@ Total: **3,516** lines of code across **23** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 673 · **Forks**: 19 · **Open issues**: 62 · **Contributors**: 3
+- **Stars**: 674 · **Forks**: 19 · **Open issues**: 62 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **3,516** lines of code across **23** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-05 | 1 | 0 | 0 | 1 | 2 | 3 |
-| last180d | 2026-06-07 | 1 | 0 | 0 | 1 | 3 | 3 |
-| 360d | 2025-12-09 | 2 | 0 | 0 | 7 | 7 | 6 |
-| last720d | 2024-12-14 | 4 | 0 | 5 | 14 | 15 | 12 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-06 | 1 | 0 | 0 | 1 | 2 | 3 |
+| last180d | 2026-06-08 | 1 | 0 | 0 | 1 | 3 | 3 |
+| 360d | 2025-12-10 | 2 | 0 | 0 | 7 | 7 | 6 |
+| last720d | 2024-12-15 | 4 | 0 | 5 | 14 | 15 | 12 |
 
 ## Release assets
 
@@ -67,4 +67,4 @@ Install metadata for pacseek lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:45:51Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:22:05Z._
